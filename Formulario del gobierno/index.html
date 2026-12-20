@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="validaciones.js">
+  <title>Registro Sede Electrónica de Educación</title>
+</head>
+<body>
+  
+  <p>*Datos de carácter obligatorio</p>
+
+  <!-- Aquí aparecerán los errores en rojo cuando JavaScript los detecte -->
+  <div id="caja-errores" style="color: red;"></div>
+
+  <!-- novalidate evita que el navegador muestre sus propios mensajes y deja trabajar a nuestro JS -->
+  <form id="miFormulario" action="#" method="post" novalidate>
+
+    <fieldset>
+      <legend>DATOS DEL USUARIO</legend>
+
+      <p>
+        <label for="nombre">*Nombre:</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Ej: María">
+      </p>
+
+      <p>
+        <label for="apellido1">*Primer apellido:</label>
+        <input type="text" id="apellido1" name="apellido1" placeholder="Ej: García">
+      </p>
+
+      <p>
+        <label for="apellido2">Segundo apellido:</label>
+        <input type="text" id="apellido2" name="apellido2" placeholder="Ej: López">
+      </p>
+
+      <p>
+        <label for="fecha">*Fecha nacimiento:</label>
+        <input type="text" id="fecha" name="fecha" placeholder="dd/mm/aaaa">
+      </p>
+
+      <p>
+        <label for="tipoDoc">*Tipo documento:</label>
+        <select id="tipoDoc" name="tipoDoc">
+          <option value="DNI">DNI</option>
+          <option value="NIE">NIE</option>
+        </select>
+      </p>
+
+      <p>
+        <label for="numDoc">*Nº documento:</label>
+        <input type="text" id="numDoc" name="numDoc" placeholder="Ej: 12345678Z">
+      </p>
+      <p>Este identificador se utilizará como usuario de acceso a la Sede electrónica.</p>
+
+      <p>
+        <label for="pass1">*Contraseña:</label>
+        <input type="password" id="pass1" name="pass1" placeholder="Más de 12 caracteres, número y símbolo">
+      </p>
+
+      <p>
+        <label for="pass2">*Repita contraseña:</label>
+        <input type="password" id="pass2" name="pass2" placeholder="Repita la contraseña">
+      </p>
+
+      <p>
+        <label for="soporte">*Número de soporte/IDESP/IXESP:</label>
+        <input type="text" id="soporte" name="soporte" placeholder="Ej: AAA123456">
+      </p>
+      <p>
+        Si selecciona como Tipo de Documento DNI deberá informar el IDESP, si por el contrario selecciona NIE deberá informar el IXESP para que el Sistema pueda verificar sus Datos de Identidad con la Dirección General de la Policía.
+        <a href="#">Ver ayuda identidad</a>
+      </p>
+      <p>
+        Le recordamos en tal caso, que la información introducida en los campos <b>Nombre</b>, <b>Primer apellido</b> y <b>Segundo apellido</b> (en caso de estar informado) deben ser <b>EXACTAMENTE IGUALES</b> a los existentes en su documento de identificación.
+      </p>
+
+      <p>
+        <label for="correo1">*Correo electrónico:</label>
+        <input type="text" id="correo1" name="correo1" placeholder="Ej: correo@ejemplo.com">
+      </p>
+
+      <p>
+        <label for="correo2">*Repita correo electrónico:</label>
+        <input type="text" id="correo2" name="correo2" placeholder="Repita su correo electrónico">
+      </p>
+
+      <p>
+        <label for="telefono">*Teléfono móvil:</label>
+        <input type="text" id="telefono" name="telefono" placeholder="Ej: 612345678">
+      </p>
+      <p>El correo electrónico y el teléfono móvil indicados se utilizarán para recibir comunicaciones relativas a los trámites implementados en esta sede electrónica.</p>
+
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend>DECLARACIONES</legend>
+
+      <p>
+        <input type="checkbox" id="checkVeracidad" name="checkVeracidad">
+        <label for="checkVeracidad">
+          *Declaro que los datos que figuran en la solicitud de registro son ciertos, asumiendo en caso contrario, las responsabilidades que pudieran derivarse de su inexactitud y autorizando al Ministerio de Educación y Formación Profesional la consulta de los mismos en el Sistema de Verificación de Datos de Identidad de la Dirección General de la Policía.
+        </label>
+      </p>
+
+      <p>
+        <input type="checkbox" id="checkConsentimiento" name="checkConsentimiento">
+        <label for="checkConsentimiento">*Doy mi consentimiento</label>
+      </p>
+
+      <h3>Información importante</h3>
+      <p>Al firmar esta petición queda establecido que usted presta su consentimiento expreso al tratamiento de sus datos personales. Lea, antes de firmar, la información básica.</p>
+
+      <h4>Información básica</h4>
+      <p>Los datos personales recogidos serán incorporados en el registro de actividades de tratamiento del Ministerio de Educación y Formación Profesional denominado <b>SEDE ELECTRÓNICA</b> en cumplimiento del Reglamento General de Protección de Datos:</p>
+
+      <ul>
+        <li><b>Responsable del tratamiento:</b> Subsecretaría de Educación y Formación Profesional</li>
+        <li><b>Finalidad:</b> Registro de los ciudadanos en la sede electrónica del Ministerio, para realizar trámites electrónicos de los que el ministerio es competente, comprendiendo todo el ciclo del trámite administrativo</li>
+        <li><b>Legitimación:</b> Consentimiento del interesado y orden EDU/947/2010, de 13 de abril por la que se crea y regula el registro electrónico del Ministerio de Educación y Formación Profesional</li>
+        <li><b>Destinatarios:</b> No están previstos</li>
+        <li><b>Derechos:</b> Acceso, rectificación, limitación del tratamiento, portabilidad de los datos, oposición y a no ser objeto de decisiones individualizadas.</li>
+      </ul>
+
+      <p>
+        Declaro que he leído la INFORMACIÓN BÁSICA referente a los derechos a ejercitar. Puede consultar la información adicional y detallada sobre protección de datos en el siguiente enlace:
+        <a href="https://sede.educacion.gob.es/registro-electronico/proteccion-datos" target="_blank">https://sede.educacion.gob.es/registro-electronico/proteccion-datos</a>
+      </p>
+    </fieldset>
+
+    <br>
+
+    <button type="submit">Aceptar</button>
+
+  </form>
+
+  <!-- Enlazamos el archivo JavaScript al final del body -->
+  <script src="validaciones.js"></script>
+</body>
+</html>

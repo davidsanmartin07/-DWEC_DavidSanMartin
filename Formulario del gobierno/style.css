@@ -1,0 +1,189 @@
+/* Estilos generales de la página con letra más grande y legible */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  background-color: #ffffff;
+  color: #333333;
+  margin: 25px auto;
+  max-width: 980px;
+}
+
+/* Texto superior "*Datos de carácter obligatorio" */
+body > p:first-child {
+  font-size: 15px;
+  color: #333333;
+  margin-bottom: 18px;
+}
+
+/* Caja de errores (igual que la captura del formulario original) */
+#caja-errores {
+  background-color: #fdf2f2;
+  border: 1px solid #d9534f;
+  color: #a94442;
+  padding: 15px 18px;
+  margin-bottom: 22px;
+  font-size: 15px;
+}
+
+#caja-errores:empty {
+  display: none;
+}
+
+#caja-errores ul {
+  margin: 10px 0 0 22px;
+  padding: 0;
+}
+
+#caja-errores li {
+  margin-bottom: 6px;
+}
+
+/* Secciones sin caja alrededor, solo una línea azul arriba como en el PDF */
+fieldset {
+  border: none;
+  border-top: 2px solid #0b4a7d;
+  padding: 18px 0 5px 0;
+  margin-bottom: 5px;
+}
+
+/* Título de cada sección en azul oscuro y mayúsculas */
+legend {
+  color: #0b4a7d;
+  font-weight: bold;
+  font-size: 16px;
+  padding-right: 12px;
+  text-transform: uppercase;
+}
+
+/* Separación vertical entre filas del formulario */
+fieldset p {
+  margin: 12px 0;
+}
+
+/* Etiquetas alineadas a la derecha igual que en la imagen del PDF */
+label {
+  display: inline-block;
+  width: 280px;
+  text-align: right;
+  font-weight: bold;
+  font-size: 16px;
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+/* Estilo general de los cuadros de texto y desplegable */
+input[type="text"],
+input[type="password"],
+select {
+  padding: 6px 8px;
+  font-size: 16px;
+  border: 1px solid #cccccc;
+  background-color: #f9f9f9;
+  color: #333333;
+  vertical-align: middle;
+}
+
+/* Al hacer clic dentro de un campo, borde azul suave */
+input[type="text"]:focus,
+input[type="password"]:focus,
+select:focus {
+  outline: none;
+  border: 1px solid #66afe9;
+  background-color: #ffffff;
+}
+
+/* Anchos específicos de los campos según la captura del PDF */
+#nombre,
+#apellido1,
+#apellido2,
+#numDoc,
+#telefono {
+  width: 220px;
+}
+
+#fecha,
+#soporte {
+  width: 125px;
+}
+
+#tipoDoc {
+  width: 85px;
+  background-color: #e9eef5;
+}
+
+#pass1,
+#pass2,
+#correo1,
+#correo2 {
+  width: 340px;
+}
+
+/* Cajas informativas azul claro (las 3 notas del formulario original) */
+.caja-info {
+  background-color: #e6f0fa;
+  border: 1px solid #b8d1ea;
+  color: #222222;
+  padding: 12px 16px;
+  margin: 10px 0 15px 294px; /* Alineado justo debajo de los inputs */
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.caja-info a {
+  color: #0b4a7d;
+}
+
+/* Checkboxes en la sección DECLARACIONES */
+input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin-left: 20px;
+  vertical-align: top;
+  margin-top: 3px;
+}
+
+input[type="checkbox"] + label {
+  display: inline-block;
+  width: 890px;
+  text-align: left;
+  font-weight: normal;
+  font-size: 16px;
+  margin-left: 8px;
+  line-height: 1.5;
+}
+
+/* Textos legales de Protección de Datos */
+fieldset h3,
+fieldset h4 {
+  color: #0b4a7d;
+  font-size: 16px;
+  margin: 18px 0 8px 20px;
+}
+
+fieldset > p,
+fieldset > ul {
+  margin-left: 20px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+fieldset li {
+  margin-bottom: 6px;
+}
+
+/* Botón Aceptar clásico */
+button {
+  background-color: #0b4a7d;
+  color: #ffffff;
+  border: 1px solid #08365c;
+  padding: 8px 26px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 20px;  
+  margin-top: 5px;    
+}
+
+button:hover {
+  background-color: #08365c;
+}
