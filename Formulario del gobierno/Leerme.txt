@@ -2,4 +2,4 @@ Enlace al video de YouTube:
 https://www.youtube.com/watch?v=r5dmXRzTYGA
 
 Enlace a GitHub:
-https://github.com/davidsanmartin07/-DWEC_DavidSanMartin/edit/practica_alumnado/Formulario%20del%20gobierno
+https://github.com/davidsanmartin07/-DWEC_DavidSanMartin/tree/practica_alumnado/Formulario%20del%20gobierno
